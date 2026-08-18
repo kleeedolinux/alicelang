@@ -1,0 +1,4 @@
+type Option
+  Some(value: String)
+  None
+end

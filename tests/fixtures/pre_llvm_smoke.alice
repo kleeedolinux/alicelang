@@ -1,0 +1,7 @@
+fn take(value: String): String
+  return value
+end
+
+fn use(value: String): String
+  take(value)
+end

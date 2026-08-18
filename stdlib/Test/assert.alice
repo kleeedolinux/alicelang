@@ -1,0 +1,3 @@
+fn equal(left: Int, right: Int): Bool
+  left == right
+end

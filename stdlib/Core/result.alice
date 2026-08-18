@@ -1,0 +1,4 @@
+type Result
+  Ok(value: String)
+  Err(message: String)
+end
